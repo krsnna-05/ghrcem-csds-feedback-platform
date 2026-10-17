@@ -83,7 +83,7 @@ const TeacherWiseReport = ({
                       className="hover:bg-muted/40 transition-colors"
                     >
                       <td className="border border-border px-3 py-2">
-                        {idx + ". "}
+                        {idx + 1 + ". "}
                         {questions[idx]}
                       </td>
                       <td className="border border-border px-3 py-2 text-center">

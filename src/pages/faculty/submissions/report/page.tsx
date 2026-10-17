@@ -63,7 +63,12 @@ const ReportPage = () => {
         Type={formData?.Type || ""}
         Branch={formData?.Branch || ""}
       />
-      <FormSummary id={formId || ""} type={formData?.Type || ""} />
+      <FormSummary
+        id={formId || ""}
+        type={formData?.Type || ""}
+        formName={formData?.Name}
+        branch={formData?.Branch}
+      />
     </div>
   );
 };
