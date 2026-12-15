@@ -10,7 +10,7 @@ interface AuthContextType {
     userId: string,
     email: string,
     name: string,
-    auth: boolean | null
+    auth: boolean | null,
   ) => void;
   clearAuth: () => void;
 }
@@ -29,7 +29,7 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({
     userId: string,
     email: string,
     name: string,
-    auth: boolean | null
+    auth: boolean | null,
   ) => {
     setUserId(userId);
     setEmail(email);

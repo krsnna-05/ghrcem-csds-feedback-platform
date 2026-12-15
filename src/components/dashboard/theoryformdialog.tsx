@@ -34,7 +34,7 @@ const formSchema = z.object({
       z.object({
         facultyName: z.string().min(1, "Faculty name required"),
         subject: z.string().min(1, "Subject required"),
-      })
+      }),
     )
     .min(1, "Add at least one faculty"),
 });
@@ -54,7 +54,7 @@ export default function CreateTheoryFormButton() {
       name: "",
       type: "Theory",
       branch: "",
-      faculties: [{ facultyName: "", subject: "" }],
+      faculties: [{ facultyName: "Prof. ", subject: "" }],
     },
   });
 
@@ -135,7 +135,7 @@ export default function CreateTheoryFormButton() {
               FormsCreated: 1,
               FeedbackTaken: 0,
             },
-          })
+          }),
         );
       } else if (analyticsRow.total === 1) {
         const monthlyRow = analyticsRow.rows[0];
@@ -160,7 +160,7 @@ export default function CreateTheoryFormButton() {
             rowId: monthlyRow.$id,
             column: "FormsCreated",
             value: 1,
-          })
+          }),
         );
 
         if (allRowResult.total > 0) {
@@ -171,7 +171,7 @@ export default function CreateTheoryFormButton() {
               rowId: allRowResult.rows[0].$id,
               column: "FormsCreated",
               value: 1,
-            })
+            }),
           );
         }
       }
